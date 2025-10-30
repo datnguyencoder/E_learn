@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyCircle - Study Smarter. Together.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="home-page">
+    <!-- Animated Background -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+    </div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-text">StudyCircle</span>
+                <div class="logo-underline"></div>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#stats" class="nav-link">Stats</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="btn-login">Login</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Study Smarter.</span>
+                <span class="title-line">Together.</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="typing-text">Collaborate in real-time with your study group — powered by AI.</span>
+            </p>
+            <div class="cta-group">
+                <button class="btn-cta btn-cta-primary" id="startLearning">
+                    <span>Start Learning Now</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="10000">0</div>
+                    <div class="stat-label">Active Students</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Study Groups</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="50000">0</div>
+                    <div class="stat-label">Flashcards Created</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-header">
+            <span class="features-tag">FEATURES</span>
+            <h2 class="section-title">What You Can Do</h2>
+            <p class="section-subtitle">Everything you need to study smarter and collaborate better</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-tilt>
+                <div class="feature-number">01</div>
+                <h3 class="feature-title">Realtime Chat for Study Groups</h3>
+                <p class="feature-description">Connect instantly with your peers in organized study groups with seamless real-time messaging.</p>
+                <div class="feature-hover-line"></div>
+            </div>
+            <div class="feature-card" data-tilt>
+                <div class="feature-number">02</div>
+                <h3 class="feature-title">Flashcards & Quizzes (AI-generated)</h3>
+                <p class="feature-description">Transform your notes into interactive flashcards and quizzes automatically using advanced AI.</p>
+                <div class="feature-hover-line"></div>
+            </div>
+            <div class="feature-card" data-tilt>
+                <div class="feature-number">03</div>
+                <h3 class="feature-title">Task Management</h3>
+                <p class="feature-description">Organize your study tasks with an intuitive board view that keeps you on track and focused.</p>
+                <div class="feature-hover-line"></div>
+            </div>
+            <div class="feature-card" data-tilt>
+                <div class="feature-number">04</div>
+                <h3 class="feature-title">Whiteboard Collaboration</h3>
+                <p class="feature-description">Brainstorm and visualize concepts together in real-time with a shared collaborative workspace.</p>
+                <div class="feature-hover-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="stats-container">
+            <div class="stats-content">
+                <h2 class="stats-title">Join Thousands of Students</h2>
+                <p class="stats-description">StudyCircle is trusted by students worldwide to enhance their learning experience</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-big-number" data-count="98">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-card-label">Success Rate</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-big-number" data-count="24">0</div>
+                    <div class="stat-suffix">/7</div>
+                    <div class="stat-card-label">Available Support</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-big-number" data-count="150">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-card-label">Universities</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-header">
+                <span class="contact-tag">GET IN TOUCH</span>
+                <h2 class="contact-title">Let's Start Learning Together</h2>
+                <p class="contact-subtitle">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-input" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-input" placeholder="How can we help you?" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-textarea" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-title">Email Us</div>
+                        <div class="info-text">support@studycircle.com</div>
+                        <div class="info-description">We'll respond within 24 hours</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-title">Join Community</div>
+                        <div class="info-text">Discord Server</div>
+                        <div class="info-description">Connect with other students</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-title">Follow Us</div>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">GitHub</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer-text">© 2025 StudyCircle – Learn Smarter Together.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

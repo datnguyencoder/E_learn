@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyCircle - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">StudyCircle</div>
+        <nav class="sidebar-nav">
+            <a href="#" class="sidebar-link active" data-module="chat">Chat</a>
+            <a href="#" class="sidebar-link" data-module="flashcards">Flashcards</a>
+            <a href="#" class="sidebar-link" data-module="tasks">Tasks</a>
+            <a href="#" class="sidebar-link" data-module="whiteboard">Whiteboard</a>
+            <a href="#" class="sidebar-link" data-module="ai-tutor">AI Tutor</a>
+            <a href="#" class="sidebar-link" data-module="settings">Settings</a>
+            <a href="index.html" class="sidebar-link">Logout</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Top Header -->
+        <header class="dashboard-header">
+            <div class="dashboard-header-content">
+                <h2 class="welcome-text">Welcome back, Student!</h2>
+                <div class="user-display">Dat Nguyen</div>
+            </div>
+        </header>
+
+        <!-- Content Modules -->
+        <div class="content-area">
+            <!-- Chat Module -->
+            <div class="module active" id="chat-module">
+                <div class="chat-layout">
+                    <div class="chat-sidebar">
+                        <h3 class="chat-sidebar-title">Study Groups</h3>
+                        <div class="chat-group-list">
+                            <div class="chat-group active">
+                                <div class="group-name">CS101 - Data Structures</div>
+                                <div class="group-preview">Sarah: See you at 3pm!</div>
+                            </div>
+                            <div class="chat-group">
+                                <div class="group-name">Math 205 - Calculus II</div>
+                                <div class="group-preview">John: Check out this problem...</div>
+                            </div>
+                            <div class="chat-group">
+                                <div class="group-name">Physics Study Squad</div>
+                                <div class="group-preview">Emma: Thanks for the notes!</div>
+                            </div>
+                            <div class="chat-group">
+                                <div class="group-name">English Literature</div>
+                                <div class="group-preview">Mike: Anyone read chapter 5?</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-main">
+                        <div class="chat-header">
+                            <h3 class="chat-title">CS101 - Data Structures</h3>
+                            <div class="chat-members">12 members online</div>
+                        </div>
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="message">
+                                <div class="message-avatar">SC</div>
+                                <div class="message-body">
+                                    <div class="message-header">
+                                        <span class="message-author">Sarah Chen</span>
+                                        <span class="message-time">2:45 PM</span>
+                                    </div>
+                                    <div class="message-content">Hey everyone! Ready for today's study session?</div>
+                                </div>
+                            </div>
+                            <div class="message">
+                                <div class="message-avatar">AK</div>
+                                <div class="message-body">
+                                    <div class="message-header">
+                                        <span class="message-author">Alex Kumar</span>
+                                        <span class="message-time">2:47 PM</span>
+                                    </div>
+                                    <div class="message-content">Yes! I've got some questions about binary trees from yesterday's lecture.</div>
+                                </div>
+                            </div>
+                            <div class="message message-own">
+                                <div class="message-avatar">YO</div>
+                                <div class="message-body">
+                                    <div class="message-header">
+                                        <span class="message-author">You</span>
+                                        <span class="message-time">2:49 PM</span>
+                                    </div>
+                                    <div class="message-content">I'm here! Let's go through the tree traversal examples.</div>
+                                </div>
+                            </div>
+                            <div class="message">
+                                <div class="message-avatar">SC</div>
+                                <div class="message-body">
+                                    <div class="message-header">
+                                        <span class="message-author">Sarah Chen</span>
+                                        <span class="message-time">2:50 PM</span>
+                                    </div>
+                                    <div class="message-content">Perfect! I'll share my notes in a sec.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chat-input-container">
+                            <input type="text" class="chat-input" placeholder="Type your message..." id="chatInput">
+                            <button class="chat-send-btn" id="sendMessage">Send</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flashcards Module -->
+            <div class="module" id="flashcards-module">
+                <div class="flashcards-container">
+                    <div class="upload-section">
+                        <div class="upload-area" id="uploadArea">
+                            <h3 class="upload-title">Drop your PDF notes here</h3>
+                            <p class="upload-subtitle">or click to browse files</p>
+                        </div>
+                        <button class="btn-generate" id="generateFlashcards">Generate Flashcards</button>
+                    </div>
+                    <div class="flashcards-grid" id="flashcardsGrid">
+                        <div class="flashcard">
+                            <div class="flashcard-inner">
+                                <div class="flashcard-front">
+                                    <div class="card-label">Question</div>
+                                    <p>What is the time complexity of binary search?</p>
+                                </div>
+                                <div class="flashcard-back">
+                                    <div class="card-label">Answer</div>
+                                    <p>O(log n) - Binary search divides the search space in half with each iteration.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flashcard">
+                            <div class="flashcard-inner">
+                                <div class="flashcard-front">
+                                    <div class="card-label">Question</div>
+                                    <p>Define a linked list data structure.</p>
+                                </div>
+                                <div class="flashcard-back">
+                                    <div class="card-label">Answer</div>
+                                    <p>A linear data structure where elements are stored in nodes, each containing data and a reference to the next node.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flashcard">
+                            <div class="flashcard-inner">
+                                <div class="flashcard-front">
+                                    <div class="card-label">Question</div>
+                                    <p>What is a stack?</p>
+                                </div>
+                                <div class="flashcard-back">
+                                    <div class="card-label">Answer</div>
+                                    <p>A LIFO (Last In, First Out) data structure supporting push and pop operations.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flashcard">
+                            <div class="flashcard-inner">
+                                <div class="flashcard-front">
+                                    <div class="card-label">Question</div>
+                                    <p>Explain hash table collision.</p>
+                                </div>
+                                <div class="flashcard-back">
+                                    <div class="card-label">Answer</div>
+                                    <p>When two different keys hash to the same index, resolved through chaining or open addressing.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flashcard">
+                            <div class="flashcard-inner">
+                                <div class="flashcard-front">
+                                    <div class="card-label">Question</div>
+                                    <p>What is recursion?</p>
+                                </div>
+                                <div class="flashcard-back">
+                                    <div class="card-label">Answer</div>
+                                    <p>A function that calls itself to solve smaller instances of the same problem until reaching a base case.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flashcard">
+                            <div class="flashcard-inner">
+                                <div class="flashcard-front">
+                                    <div class="card-label">Question</div>
+                                    <p>Define Big O notation.</p>
+                                </div>
+                                <div class="flashcard-back">
+                                    <div class="card-label">Answer</div>
+                                    <p>A mathematical notation describing the upper bound of an algorithm's time or space complexity.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-quiz">Start Quiz Mode</button>
+                </div>
+            </div>
+
+            <!-- Tasks Module -->
+            <div class="module" id="tasks-module">
+                <div class="tasks-board">
+                    <div class="task-column">
+                        <h3 class="column-header">TO-DO</h3>
+                        <div class="task-list" data-column="todo">
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Review Chapter 4 - Trees</div>
+                                <div class="task-meta">Due: Tomorrow</div>
+                            </div>
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Complete practice problems</div>
+                                <div class="task-meta">Math 205</div>
+                            </div>
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Read research paper on algorithms</div>
+                                <div class="task-meta">CS101</div>
+                            </div>
+                        </div>
+                        <button class="add-task-btn" data-column="todo">Add Task</button>
+                    </div>
+                    <div class="task-column">
+                        <h3 class="column-header">IN PROGRESS</h3>
+                        <div class="task-list" data-column="progress">
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Study for midterm exam</div>
+                                <div class="task-meta">Physics</div>
+                            </div>
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Group project presentation</div>
+                                <div class="task-meta">Due: Friday</div>
+                            </div>
+                        </div>
+                        <button class="add-task-btn" data-column="progress">Add Task</button>
+                    </div>
+                    <div class="task-column">
+                        <h3 class="column-header">DONE</h3>
+                        <div class="task-list" data-column="done">
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Submit homework assignment</div>
+                                <div class="task-meta">CS101</div>
+                            </div>
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Watch lecture recordings</div>
+                                <div class="task-meta">Math 205</div>
+                            </div>
+                            <div class="task-card" draggable="true">
+                                <div class="task-title">Create flashcards set</div>
+                                <div class="task-meta">English Lit</div>
+                            </div>
+                        </div>
+                        <button class="add-task-btn" data-column="done">Add Task</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Whiteboard Module -->
+            <div class="module" id="whiteboard-module">
+                <div class="whiteboard-container">
+                    <div class="whiteboard-toolbar">
+                        <button class="tool-btn active" data-tool="draw">Draw</button>
+                        <button class="tool-btn" data-tool="erase">Erase</button>
+                        <button class="tool-btn" data-tool="text">Text</button>
+                        <button class="tool-btn" data-tool="clear">Clear</button>
+                        <div class="collaborators">3 members active</div>
+                    </div>
+                    <canvas class="whiteboard-canvas" id="whiteboardCanvas"></canvas>
+                </div>
+            </div>
+
+            <!-- AI Tutor Module -->
+            <div class="module" id="ai-tutor-module">
+                <div class="ai-tutor-container">
+                    <h2 class="ai-tutor-title">AI Study Assistant</h2>
+                    <div class="ai-messages" id="aiMessages">
+                        <div class="ai-message ai-message-bot">
+                            <div class="ai-message-content">
+                                Hello! I'm your AI study assistant. Ask me anything about your subjects, and I'll help you understand complex concepts, solve problems, or create study materials.
+                            </div>
+                        </div>
+                        <div class="ai-message ai-message-user">
+                            <div class="ai-message-content">
+                                Can you explain how binary search trees work?
+                            </div>
+                        </div>
+                        <div class="ai-message ai-message-bot">
+                            <div class="ai-message-content">
+                                Of course! A Binary Search Tree (BST) is a tree data structure where each node has at most two children. The key property is that for any node:
+                                <br><br>
+                                • All values in the left subtree are smaller than the node's value
+                                <br>
+                                • All values in the right subtree are greater than the node's value
+                                <br><br>
+                                This property makes searching very efficient - O(log n) in balanced trees. Would you like me to walk through an example or explain tree operations?
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ai-input-container">
+                        <input type="text" class="ai-input" placeholder="Ask your AI tutor..." id="aiInput">
+                        <button class="ai-send-btn" id="sendAI">Send</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Module -->
+            <div class="module" id="settings-module">
+                <div class="settings-container">
+                    <h2 class="settings-title">Settings</h2>
+                    <div class="settings-section">
+                        <h3 class="settings-section-title">Profile</h3>
+                        <div class="settings-item">
+                            <label class="settings-label">Display Name</label>
+                            <input type="text" class="settings-input" value="Dat Nguyen">
+                        </div>
+                        <div class="settings-item">
+                            <label class="settings-label">Email</label>
+                            <input type="email" class="settings-input" value="dat.nguyen@studycircle.com">
+                        </div>
+                    </div>
+                    <div class="settings-section">
+                        <h3 class="settings-section-title">Notifications</h3>
+                        <div class="settings-item">
+                            <label class="settings-label">Study Group Messages</label>
+                            <div class="toggle-switch active">
+                                <div class="toggle-slider"></div>
+                            </div>
+                        </div>
+                        <div class="settings-item">
+                            <label class="settings-label">Task Reminders</label>
+                            <div class="toggle-switch active">
+                                <div class="toggle-slider"></div>
+                            </div>
+                        </div>
+                        <div class="settings-item">
+                            <label class="settings-label">AI Study Tips</label>
+                            <div class="toggle-switch">
+                                <div class="toggle-slider"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-save-settings">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
